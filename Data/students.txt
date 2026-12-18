@@ -1,0 +1,7 @@
+2023001,Ahmed Hassan,Computer Science,3,3.45
+2023002,Mariam Ali,Information Systems,2,3.8
+2023003,Omar Khaled,Computer Science,4,2.75
+2023004,Nour Adel,Information Technology,1,3.2
+2023005,Youssef Samir,Information Systems,3,1.85
+12,Ahmed said,Cs,3,3.3
+202444550,Ahmad Ali,is,2,3.0
